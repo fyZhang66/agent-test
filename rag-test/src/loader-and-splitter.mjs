@@ -14,6 +14,7 @@ const documents = await cheerioLoader.load();
 
 const textSplitter = new RecursiveCharacterTextSplitter({
     chunkSize: 400,
+    // overlap will only be applied when the chunk size is exceeded, so it won't always be applied
     chunkOverlap: 50,
     separators: ["\n\n", "\n", ". ", " ", ""]
 });
