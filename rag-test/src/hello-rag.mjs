@@ -101,6 +101,7 @@ for (const question of questions) {
   console.log("=".repeat(80));
 
   // retriever get relevant documents
+  // embeding questions by retriever
   const retrievedDocs = await retriever.invoke(question);
 
   // use similaritySearchWithScore to get similarity score
